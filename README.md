@@ -31,3 +31,7 @@ python scripts/train.py        # ~3 min
 python scripts/evaluate.py
 python -m unittest discover tests
 ```
+
+## paper
+
+wrote up the method and results as a short paper: [docs/paper.pdf](docs/paper.pdf)
